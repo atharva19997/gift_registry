@@ -50,8 +50,8 @@
     "description": "Compact handheld design heats quickly for convenient touch-ups",
     "imageUrl": "https://www.domesticappliances.philips.co.in/cdn/shop/files/STH5020-40_1_2c6532e4-cfe7-415c-b16f-a2f3593b642d.jpg",
     "link": "https://www.domesticappliances.philips.co.in/products/philips-5000-series-handheld-steamer-with-lightweight-design-for-effortless-wrinkle-removal-sth5020-40",
-    "status": "available",
-    "giftedBy": []
+    "status": "gifted",
+    "giftedBy": ["Himadri","Tanistha"]
   },
   {
     "id": "g7",
@@ -104,8 +104,8 @@
     "description": "Stainless Steel Pot 23 Liters | Durable | Sleek Modern Kitchen Storage",
     "imageUrl": "https://m.media-amazon.com/images/I/710VkycU6zL._SX679_.jpg",
     "link": "https://amzn.in/d/0fON1gKp",
-    "status": "available",
-    "giftedBy": []
+    "status": "gifted",
+    "giftedBy": ["Sharmishtha","Kaju"]
   },
   {
     "id": "g13",
@@ -131,6 +131,15 @@
     "description": "Atomberg Althea Cold Press Juicer For Home | Auto Reverse | Ideal for Fruit, Veggie Juices, Coconut Milk | Black",
     "imageUrl": "https://m.media-amazon.com/images/I/71D5d1gMLJL._SX679_.jpg",
     "link": " https://amzn.in/d/0fVtxHiJ",
+    "status": "available",
+    "giftedBy": []
+  },
+  {
+    "id": "g16",
+    "title": "Stainless Steel Chopping Board",
+    "description": "Non Slip| Rust Proof | Easy to use| Round Edge| For Cutting Vegetables, Fruits",
+    "imageUrl": "https://m.media-amazon.com/images/I/51XHUeO33nL._SX679_.jpg",
+    "link": " https://www.amazon.in/dp/B09VGNJ5K1",
     "status": "available",
     "giftedBy": []
   }
