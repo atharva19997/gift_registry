@@ -250,6 +250,33 @@ section {
   color: #fff;
 }
 
+.sort {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin: -1.5rem 0 2.5rem;
+}
+.sort__label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--plum-soft);
+}
+.sort__select {
+  font-family: var(--body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--plum);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+}
+.sort__select:hover,
+.sort__select:focus { border-color: var(--marigold); outline: none; }
+.sort__select:focus-visible { box-shadow: 0 0 0 3px rgba(211, 162, 65, 0.35); }
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));

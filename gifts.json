@@ -6,6 +6,7 @@
     "imageUrl": "https://www.solara.in/cdn/shop/files/AFO_Combo_0a32edd4-6b10-4561-827b-89451b959a9d.jpg",
     "link": "https://www.solara.in/products/air-fryer-oven",
     "status": "gifted",
+    "priority": 13,
     "giftedBy": ["Hema","Shilpa","Rucha","Pallavi","Anjali","Seema","Snehal","Paulina","Sandhya","Poonam"]
   },
   {
@@ -15,6 +16,7 @@
     "imageUrl": "https://www.glasafe.com/cdn/shop/files/Artboard9_dbb647c6-4954-4168-903f-fd13a7c7df51.png",
     "link": "https://www.glasafe.com/products/set-of-3-large-borosilicate-glass-jars-for-storage-1000ml",
     "status": "available",
+    "priority": 10,
     "giftedBy": []
   },
   {
@@ -24,6 +26,7 @@
     "imageUrl": "https://zouk.co.in/cdn/shop/files/Amalia4135_1x1_1834281f-ca6c-4ecb-a0bf-d52ce80f0137.jpg",
     "link": "https://zouk.co.in/collections/amalia-laptop-backpack/products/amalia-backpack-large-nawabi-couture",
     "status": "gifted",
+    "priority": 16,
     "giftedBy": ["Maitreyee"]
   },
   {
@@ -33,6 +36,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61OPeCUwSwL._SX679_.jpg",
     "link": "https://amzn.in/d/0b98rDtd",
     "status": "available",
+    "priority": 3,
     "giftedBy": []
   },
   {
@@ -42,6 +46,7 @@
     "imageUrl": "https://www.glasafe.com/cdn/shop/files/yskmvt8938mae79vbjec.webp",
     "link": "https://www.glasafe.com/products/glasafe-premium-office-meal-combo-with-tiffins-bottle-bag-set-of-5",
     "status": "available",
+    "priority": 11,
     "giftedBy": []
   },
   {
@@ -51,6 +56,7 @@
     "imageUrl": "https://www.domesticappliances.philips.co.in/cdn/shop/files/STH5020-40_1_2c6532e4-cfe7-415c-b16f-a2f3593b642d.jpg",
     "link": "https://www.domesticappliances.philips.co.in/products/philips-5000-series-handheld-steamer-with-lightweight-design-for-effortless-wrinkle-removal-sth5020-40",
     "status": "gifted",
+    "priority": 14,
     "giftedBy": ["Himadri","Tanistha"]
   },
   {
@@ -60,6 +66,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71xrlc2z+HL._SX679_.jpg",
     "link": "https://www.amazon.in/dp/B0F7Z6SDBQ",
     "status": "available",
+    "priority": 1,
     "giftedBy": []
   },
   {
@@ -69,6 +76,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61JU1r9AVuL._SX679_.jpg",
     "link": "https://amzn.in/d/0e29GTkw",
     "status": "available",
+    "priority": 7,
     "giftedBy": []
   },
   {
@@ -78,6 +86,7 @@
     "imageUrl": "https://homeessentials.in/cdn/shop/files/1_50755954-2169-4360-8bfd-be717e63ee0e_1220x1220_crop_center.png",
     "link": "https://homeessentials.in/products/multi-functional-7-piece-stainless-steel-kitchen-tools-set-with-stand",
     "status": "available",
+    "priority": 8,
     "giftedBy": []
   },
   {
@@ -87,6 +96,7 @@
     "imageUrl": "https://secretalchemist.com/cdn/shop/files/1_2_22b3596c-a603-4ff0-8b6a-c8d59f4abd7f.jpg?v=1785767383&width=500",
     "link": "https://secretalchemist.com/products/the-character-clean-perfume-gift-set",
     "status": "available",
+    "priority": 12,
     "giftedBy": []
   },
   {
@@ -96,6 +106,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71TgLMu5qVL._SX679_.jpg",
     "link": "https://amzn.in/d/0dLO6svG",
     "status": "available",
+    "priority": 6,
     "giftedBy": []
   },
   {
@@ -105,6 +116,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/710VkycU6zL._SX679_.jpg",
     "link": "https://amzn.in/d/0fON1gKp",
     "status": "gifted",
+    "priority": 15,
     "giftedBy": ["Sharmishtha","Kaju"]
   },
   {
@@ -114,6 +126,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71MjOcc4KgL._SX679_.jpg",
     "link": "https://amzn.in/d/02S5zrBS",
     "status": "available",
+    "priority": 5,
     "giftedBy": []
   },
   {
@@ -123,6 +136,7 @@
     "imageUrl": "https://healthsense.in/cdn/shop/files/ChatGPT_Image_Jul_17_2026_03_47_01_PM.png?v=1784283496",
     "link": " https://healthsense.in/collections/kitchen-scale/products/healthsense-weight-machine-for-kitchen-kitchen-food-weighing-scale-for-health-fitness-home-baking-cooking-with-ss-platform-touch-button-tare-function-1-year-warranty-chef-mate-ks-50",
     "status": "available",
+    "priority": 4,
     "giftedBy": []
   },
   {
@@ -132,6 +146,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71D5d1gMLJL._SX679_.jpg",
     "link": " https://amzn.in/d/0fVtxHiJ",
     "status": "available",
+    "priority": 2,
     "giftedBy": []
   },
   {
@@ -141,6 +156,7 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51XHUeO33nL._SX679_.jpg",
     "link": " https://www.amazon.in/dp/B09VGNJ5K1",
     "status": "available",
+    "priority": 9,
     "giftedBy": []
   }
 ]

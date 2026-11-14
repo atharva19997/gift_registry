@@ -26,9 +26,42 @@
   var grid = document.getElementById("giftGrid");
   var statusEl = document.getElementById("gridStatus");
   var filterButtons = document.querySelectorAll(".filter");
+  var sortSelect = document.getElementById("sortSelect");
 
-  var allGifts = [];        // full list loaded from JSON
+  var allGifts = [];        // full list loaded from JSON (file order)
   var activeFilter = "all"; // "all" | "available" | "gifted"
+  var activeSort = "picks"; // "picks" | "az" | "za"
+
+  /* ---- Priority from gifts.json: 1 first, 2 next... none = after numbered ---- */
+  function rank(g) {
+    var p = Number(g.priority);
+    return (g.priority !== undefined && g.priority !== null && g.priority !== "" && isFinite(p))
+      ? p : Infinity;
+  }
+
+  function titleOf(g) {
+    return typeof g.title === "string" ? g.title.trim() : "";
+  }
+
+  /* ---- Sort a copy of the list. Gifted items always go to the end. ---- */
+  function sortGifts(list) {
+    return list
+      .map(function (g, i) { return { g: g, i: i }; })
+      .sort(function (a, b) {
+        var ga = a.g.status === "gifted" ? 1 : 0;
+        var gb = b.g.status === "gifted" ? 1 : 0;
+        if (ga !== gb) return ga - gb;
+        if (activeSort === "az" || activeSort === "za") {
+          var c = titleOf(a.g).localeCompare(titleOf(b.g), "en", { sensitivity: "base" });
+          if (c !== 0) return activeSort === "za" ? -c : c;
+        } else {
+          var ra = rank(a.g), rb = rank(b.g);
+          if (ra !== rb) return ra < rb ? -1 : 1;
+        }
+        return a.i - b.i; // ties keep gifts.json order
+      })
+      .map(function (x) { return x.g; });
+  }
 
   /* ---- Only allow safe link protocols (blocks javascript:, data:, etc.) ---- */
   function safeUrl(url) {
@@ -188,7 +221,7 @@
   function render() {
     grid.textContent = "";
 
-    var visible = allGifts.filter(function (g) {
+    var visible = sortGifts(allGifts).filter(function (g) {
       if (activeFilter === "available") return g.status !== "gifted";
       if (activeFilter === "gifted") return g.status === "gifted";
       return true;
@@ -225,6 +258,14 @@
     });
   });
 
+  /* ---- Sort dropdown ---- */
+  if (sortSelect) {
+    sortSelect.addEventListener("change", function () {
+      activeSort = sortSelect.value || "picks";
+      render();
+    });
+  }
+
   /* ---- Load the data ---- */
   fetch("gifts.json", { cache: "no-store" })
     .then(function (res) {
@@ -232,10 +273,7 @@
       return res.json();
     })
     .then(function (data) {
-      var list = Array.isArray(data) ? data : [];
-      // Available gifts first, gifted ones at the end (original order kept within each group).
-      allGifts = list.filter(function (g) { return g.status !== "gifted"; })
-        .concat(list.filter(function (g) { return g.status === "gifted"; }));
+      allGifts = Array.isArray(data) ? data : [];
       updateCounts();
       render();
     })

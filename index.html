@@ -92,6 +92,16 @@
         <button class="filter" type="button" data-filter="gifted" aria-pressed="false">Already gifted <span class="filter__count"></span></button>
       </div>
 
+      <!-- Client side sort. Purely cosmetic, no data is written anywhere. -->
+      <div class="sort">
+        <label class="sort__label" for="sortSelect">Sort by</label>
+        <select class="sort__select" id="sortSelect">
+          <option value="picks" selected>Our top picks</option>
+          <option value="az">Name (A to Z)</option>
+          <option value="za">Name (Z to A)</option>
+        </select>
+      </div>
+
       <!-- Cards are injected here by script.js from gifts.json -->
       <div class="grid" id="giftGrid" aria-live="polite">
         <p class="grid__loading" id="gridStatus">Loading the registry&hellip;</p>
