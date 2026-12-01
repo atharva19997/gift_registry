@@ -75,9 +75,9 @@
     "description": "Steamer with Glass Lid | 18 cm | Induction Bottom | For Modak, Momos & More",
     "imageUrl": "https://m.media-amazon.com/images/I/61JU1r9AVuL._SX679_.jpg",
     "link": "https://amzn.in/d/0e29GTkw",
-    "status": "available",
+    "status": "gifted",
     "priority": 9,
-    "giftedBy": []
+    "giftedBy": ["Vaidehi"]
   },
   {
     "id": "g9",
@@ -147,7 +147,7 @@
     "link": "https://amzn.in/d/0fVtxHiJ",
     "status": "gifted",
     "priority": 2,
-    "giftedBy": ["Kriti and Kishor Deshpande"]
+    "giftedBy": ["Kirti and Kishor Deshpande"]
   },
   {
     "id": "g16",
